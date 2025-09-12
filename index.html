@@ -73,58 +73,27 @@
             margin-bottom: 2rem;
         }
 
-        /* Multi-Position Display */
-        .multiposition-banner {
-            display: flex;
-            justify-content: center;
-            gap: 1rem;
-            margin-top: 2rem;
-            flex-wrap: wrap;
+        /* Performance Banner */
+        .perf-banner {
+            background: linear-gradient(135deg, rgba(76, 175, 80, 0.2) 0%, rgba(184, 134, 11, 0.2) 100%);
+            padding: 1.5rem;
+            border-radius: 15px;
+            margin-top: 1rem;
+            border: 2px solid #4CAF50;
         }
 
-        .position-badge {
-            padding: 1rem 1.5rem;
-            border-radius: 50px;
+        .perf-title {
+            color: #4CAF50;
+            font-size: 1.4rem;
             font-weight: bold;
-            font-size: 0.9rem;
-            text-align: center;
-            min-width: 160px;
-            animation: pulse 2s infinite;
+            margin: 0;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
         }
 
-        .pos1-badge {
-            background: linear-gradient(135deg, #FF6B35, #F7931E);
-            color: #fff;
-        }
-
-        .pos2-badge {
-            background: linear-gradient(135deg, #4ECDC4, #44A08D);
-            color: #fff;
-        }
-
-        .pos3-badge {
-            background: linear-gradient(135deg, #45B7D1, #96C93D);
-            color: #fff;
-        }
-
-        .pos4-badge {
-            background: linear-gradient(135deg, #96C93D, #02AAB0);
-            color: #fff;
-        }
-
-        .pos5-badge {
-            background: linear-gradient(135deg, #667eea, #764ba2);
-            color: #fff;
-        }
-
-        .pos6-badge {
-            background: linear-gradient(135deg, #f093fb, #f5576c);
-            color: #fff;
-        }
-
-        @keyframes pulse {
-            0%, 100% { transform: scale(1); }
-            50% { transform: scale(1.05); }
+        .perf-subtitle {
+            color: #e0e0e0;
+            font-size: 1rem;
+            margin: 0.5rem 0 0 0;
         }
 
         /* Sections */
@@ -135,19 +104,7 @@
             border-radius: 20px;
             box-shadow: 0 20px 40px rgba(0,0,0,0.3);
             backdrop-filter: blur(10px);
-            animation: fadeInUp 0.8s ease-out;
             border: 1px solid rgba(184, 134, 11, 0.2);
-        }
-
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
         }
 
         .section-title {
@@ -171,161 +128,7 @@
             border-radius: 2px;
         }
 
-        /* Cards */
-        .feature-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin: 3rem 0;
-        }
-
-        .feature-card {
-            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
-            padding: 2rem;
-            border-radius: 15px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
-            transition: all 0.3s ease;
-            border: 1px solid rgba(184, 134, 11, 0.3);
-            color: #ffffff;
-        }
-
-        .feature-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
-            border-color: #b8860b;
-        }
-
-        .feature-icon {
-            font-size: 3rem;
-            color: #b8860b;
-            margin-bottom: 1rem;
-        }
-
-        .feature-title {
-            font-size: 1.5rem;
-            color: #daa520;
-            margin-bottom: 1rem;
-            font-weight: bold;
-        }
-
-        .feature-text {
-            color: #e0e0e0;
-            line-height: 1.6;
-        }
-
-        /* Multi-Position System Cards */
-        .multiposition-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin: 3rem 0;
-        }
-
-        .position-card {
-            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
-            padding: 2.5rem;
-            border-radius: 20px;
-            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
-            transition: all 0.3s ease;
-            border: 2px solid transparent;
-            color: #ffffff;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .position-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 5px;
-            background: var(--position-color);
-        }
-
-        .position-card.pos1 {
-            --position-color: #FF6B35;
-            border-color: rgba(255, 107, 53, 0.3);
-        }
-
-        .position-card.pos2 {
-            --position-color: #4ECDC4;
-            border-color: rgba(78, 205, 196, 0.3);
-        }
-
-        .position-card.pos3 {
-            --position-color: #45B7D1;
-            border-color: rgba(69, 183, 209, 0.3);
-        }
-
-        .position-card.pos4 {
-            --position-color: #96C93D;
-            border-color: rgba(150, 201, 61, 0.3);
-        }
-
-        .position-card.pos5 {
-            --position-color: #667eea;
-            border-color: rgba(102, 126, 234, 0.3);
-        }
-
-        .position-card.pos6 {
-            --position-color: #f093fb;
-            border-color: rgba(240, 147, 251, 0.3);
-        }
-
-        .position-card:hover {
-            transform: translateY(-15px);
-            border-color: var(--position-color);
-            box-shadow: 0 25px 50px rgba(0,0,0,0.6);
-        }
-
-        .position-number {
-            display: inline-block;
-            width: 60px;
-            height: 60px;
-            background: var(--position-color);
-            color: #000;
-            border-radius: 50%;
-            line-height: 60px;
-            text-align: center;
-            font-size: 1.5rem;
-            font-weight: bold;
-            margin-bottom: 1.5rem;
-        }
-
-        .position-name {
-            font-size: 1.8rem;
-            font-weight: bold;
-            color: var(--position-color);
-            margin-bottom: 1rem;
-        }
-
-        .position-config {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1rem;
-            margin: 1.5rem 0;
-        }
-
-        .config-item {
-            text-align: center;
-            padding: 1rem;
-            background: rgba(0,0,0,0.3);
-            border-radius: 10px;
-        }
-
-        .config-value {
-            font-size: 1.5rem;
-            font-weight: bold;
-            color: var(--position-color);
-        }
-
-        .config-label {
-            font-size: 0.9rem;
-            color: #e0e0e0;
-        }
-
-        /* Stats */
+        /* Stats Grid */
         .stats-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -360,6 +163,169 @@
         .stat-label {
             font-size: 1rem;
             opacity: 0.9;
+        }
+
+        /* Capital Growth */
+        .capital-growth {
+            background: linear-gradient(135deg, rgba(76, 175, 80, 0.2) 0%, rgba(184, 134, 11, 0.2) 100%);
+            padding: 3rem;
+            border-radius: 20px;
+            margin: 3rem 0;
+            border: 3px solid #4CAF50;
+            text-align: center;
+        }
+
+        .growth-title {
+            color: #4CAF50;
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .growth-amount {
+            color: #b8860b;
+            font-size: 4rem;
+            font-weight: bold;
+            margin: 1rem 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+
+        .growth-multiplier {
+            color: #FFD700;
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .growth-desc {
+            color: #e0e0e0;
+            font-size: 1.2rem;
+            font-weight: 500;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+
+        /* Feature Grid */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(184, 134, 11, 0.3);
+            color: #ffffff;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+            border-color: #b8860b;
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-title {
+            font-size: 1.5rem;
+            color: #daa520;
+            margin-bottom: 1rem;
+            font-weight: bold;
+        }
+
+        /* Lists */
+        .check-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .check-list li {
+            padding: 0.5rem 0;
+            position: relative;
+            padding-left: 2rem;
+            color: #e0e0e0;
+        }
+
+        .check-list li::before {
+            content: '✅';
+            position: absolute;
+            left: 0;
+            top: 0.5rem;
+        }
+
+        /* Monthly Table */
+        .monthly-section {
+            background: linear-gradient(135deg, rgba(76, 175, 80, 0.2) 0%, rgba(184, 134, 11, 0.2) 100%);
+            padding: 3rem;
+            border-radius: 20px;
+            border: 3px solid #4CAF50;
+            margin: 3rem 0;
+        }
+
+        .monthly-title {
+            text-align: center;
+            color: #4CAF50;
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .monthly-table {
+            background: rgba(0,0,0,0.4);
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 2rem 0;
+        }
+
+        .table-header {
+            background: linear-gradient(135deg, #b8860b, #daa520);
+            color: #000;
+            padding: 1rem;
+            font-weight: bold;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+            gap: 1rem;
+            text-align: center;
+        }
+
+        .table-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+            gap: 1rem;
+            padding: 1rem;
+            text-align: center;
+            border-bottom: 1px solid rgba(184, 134, 11, 0.2);
+            color: #e0e0e0;
+        }
+
+        .table-row:nth-child(even) {
+            background: rgba(184, 134, 11, 0.05);
+        }
+
+        .profit-positive {
+            color: #4CAF50;
+            font-weight: bold;
+        }
+
+        .table-summary {
+            text-align: center;
+            margin: 2rem 0;
+            padding: 1.5rem;
+            background: rgba(76, 175, 80, 0.15);
+            border-radius: 10px;
+        }
+
+        .summary-text {
+            color: #4CAF50;
+            font-weight: bold;
+            font-size: 1.1rem;
         }
 
         /* CTA Section */
@@ -398,7 +364,6 @@
             font-size: 1.1rem;
             transition: all 0.3s ease;
             border: 2px solid #000000;
-            backdrop-filter: blur(10px);
         }
 
         .btn-cta:hover {
@@ -406,119 +371,6 @@
             color: #daa520;
             transform: translateY(-2px);
             box-shadow: 0 10px 20px rgba(0,0,0,0.4);
-        }
-
-        /* Lists */
-        .check-list {
-            list-style: none;
-            padding: 0;
-        }
-
-        .check-list li {
-            padding: 0.5rem 0;
-            position: relative;
-            padding-left: 2rem;
-        }
-
-        .check-list li::before {
-            content: '✅';
-            position: absolute;
-            left: 0;
-            top: 0.5rem;
-            filter: hue-rotate(30deg) brightness(1.2);
-        }
-
-        /* Progressive Rules Section */
-        .multiposition-rules {
-            background: linear-gradient(135deg, rgba(184, 134, 11, 0.1) 0%, rgba(218, 165, 32, 0.1) 100%);
-            padding: 3rem;
-            border-radius: 20px;
-            margin: 3rem 0;
-            border: 2px solid rgba(184, 134, 11, 0.3);
-        }
-
-        .rule-item {
-            display: flex;
-            align-items: center;
-            margin: 2rem 0;
-            padding: 1.5rem;
-            background: rgba(0,0,0,0.2);
-            border-radius: 15px;
-            border-left: 5px solid #b8860b;
-        }
-
-        .rule-number {
-            width: 50px;
-            height: 50px;
-            background: #b8860b;
-            color: #000;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: bold;
-            font-size: 1.2rem;
-            margin-right: 2rem;
-            flex-shrink: 0;
-        }
-
-        .rule-content {
-            flex: 1;
-        }
-
-        .rule-title {
-            color: #daa520;
-            font-size: 1.3rem;
-            font-weight: bold;
-            margin-bottom: 0.5rem;
-        }
-
-        .rule-description {
-            color: #e0e0e0;
-            line-height: 1.6;
-        }
-
-        /* Monthly results table */
-        .monthly-table {
-            background: rgba(0,0,0,0.4);
-            border-radius: 10px;
-            overflow: hidden;
-            margin: 2rem 0;
-        }
-
-        .table-header {
-            background: linear-gradient(135deg, #b8860b, #daa520);
-            color: #000;
-            padding: 1rem;
-            font-weight: bold;
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
-            gap: 1rem;
-            text-align: center;
-        }
-
-        .table-row {
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
-            gap: 1rem;
-            padding: 1rem;
-            text-align: center;
-            border-bottom: 1px solid rgba(184, 134, 11, 0.2);
-            color: #e0e0e0;
-        }
-
-        .table-row:nth-child(even) {
-            background: rgba(184, 134, 11, 0.05);
-        }
-
-        .profit-positive {
-            color: #4CAF50;
-            font-weight: bold;
-        }
-
-        .profit-negative {
-            color: #ff6b6b;
-            font-weight: bold;
         }
 
         /* Disclaimer */
@@ -544,7 +396,7 @@
                 font-size: 2rem;
             }
             
-            .feature-grid, .multiposition-grid {
+            .feature-grid {
                 grid-template-columns: 1fr;
             }
             
@@ -556,44 +408,12 @@
                 padding: 0 10px;
             }
 
-            .multiposition-banner {
-                flex-direction: column;
-                align-items: center;
-            }
-
-            .rule-item {
-                flex-direction: column;
-                text-align: center;
-            }
-
-            .rule-number {
-                margin: 0 0 1rem 0;
-            }
-
             .table-header,
             .table-row {
                 grid-template-columns: 1fr;
                 gap: 0.5rem;
             }
         }
-
-        /* Smooth scrolling */
-        html {
-            scroll-behavior: smooth;
-        }
-
-        /* Loading animation */
-        .section {
-            opacity: 0;
-            animation: fadeInUp 0.8s ease-out forwards;
-        }
-
-        .section:nth-child(2) { animation-delay: 0.2s; }
-        .section:nth-child(3) { animation-delay: 0.4s; }
-        .section:nth-child(4) { animation-delay: 0.6s; }
-        .section:nth-child(5) { animation-delay: 0.8s; }
-        .section:nth-child(6) { animation-delay: 1.0s; }
-        .section:nth-child(7) { animation-delay: 1.2s; }
     </style>
 </head>
 <body>
@@ -601,355 +421,160 @@
     <header class="header">
         <div class="container">
             <div class="header-content">
-                <h1 class="logo">🎯 GOLDENDAV MULTITRADES</h1>
-                <p class="subtitle">Sistema RSI Multi-Trades - 6 Trades Simultanei su Oro XAUUSD</p>
+                <h1 class="logo">GOLDENDAV MULTITRADES</h1>
+                <p class="subtitle">Sistema RSI Multi-Trades - 2 Trades Simultanei su Oro XAUUSD</p>
                 
-                <div class="multiposition-banner">
-                    <div class="position-badge pos1-badge">
-                        🥉 TRADE 1<br>R/R 100%
-                    </div>
-                    <div class="position-badge pos2-badge">
-                        🥈 TRADE 2<br>R/R 133%
-                    </div>
-                    <div class="position-badge pos3-badge">
-                        🏆 TRADE 3<br>R/R 167%
-                    </div>
-                    <div class="position-badge pos4-badge">
-                        💎 TRADE 4<br>R/R 150%
-                    </div>
-                    <div class="position-badge pos5-badge">
-                        ⭐ TRADE 5<br>R/R 140%
-                    </div>
-                    <div class="position-badge pos6-badge">
-                        🚀 TRADE 6<br>R/R 160%
-                    </div>
-                </div>
-
-                <div style="background: linear-gradient(135deg, rgba(76, 175, 80, 0.2) 0%, rgba(184, 134, 11, 0.2) 100%); padding: 1.5rem; border-radius: 15px; margin-top: 1rem; border: 2px solid #4CAF50;">
-                    <p style="color: #4CAF50; font-size: 1.4rem; font-weight: bold; margin: 0; text-shadow: 1px 1px 2px rgba(0,0,0,0.5);">
-                        🏆 PERFORMANCE STRAORDINARIA: +1012.22% IN 6 ANNI! 🏆
-                    </p>
-                    <p style="color: #e0e0e0; font-size: 1rem; margin: 0.5rem 0 0 0;">
-                        Dal 2020 al 2025 • 20.058 posizioni testate • Rendimento 10x superiore alla media
-                    </p>
+                <div class="perf-banner">
+                    <p class="perf-title">PERFORMANCE COMPROVATA: +304.64% IN 6 ANNI!</p>
+                    <p class="perf-subtitle">Dal 2020 al 2025 • 3206 entries testate • Win Rate 76.5% costante • 6 anni consecutivi sempre in profitto</p>
                 </div>
             </div>
         </div>
     </header>
 
-    <!-- Sistema Multi-Posizione -->
+    <!-- Come Funziona il Sistema -->
     <section class="section">
         <div class="container">
-            <h2 class="section-title">🎯 SISTEMA MULTI-TRADES RSI</h2>
+            <h2 class="section-title">🎯 COME FUNZIONA IL SISTEMA</h2>
             
-            <div class="multiposition-rules">
-                <h3 style="text-align: center; margin-bottom: 2rem; color: #b8860b; font-size: 2rem;">📋 LOGICA RSI MULTI-TRADES</h3>
+            <div style="background: linear-gradient(135deg, rgba(184, 134, 11, 0.1) 0%, rgba(218, 165, 32, 0.1) 100%); padding: 3rem; border-radius: 20px; border: 2px solid rgba(184, 134, 11, 0.3); margin: 3rem 0;">
+                <h3 style="text-align: center; margin-bottom: 2rem; color: #b8860b; font-size: 2rem;">⚡ STRATEGIA MULTI-TRADES INTELLIGENTE</h3>
                 
-                <div class="rule-item">
-                    <div class="rule-number">1</div>
-                    <div class="rule-content">
-                        <div class="rule-title">Sistema Multi-Trades Simultaneo</div>
-                        <div class="rule-description">6 trades simultanei per ogni segnale con distribuzione ottimale del rischio. Ogni trade ha configurazioni risk/reward ottimizzate per massimizzare profitti su multipli livelli di prezzo con gestione avanzata del portafoglio.</div>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon" style="color: #b8860b;">🔄</div>
+                        <h3 class="feature-title">Apertura Trades Opposti</h3>
+                        <p style="color: #e0e0e0; line-height: 1.6;">
+                            Il sistema apre simultaneamente <strong style="color: #daa520;">2 trades in direzioni opposte</strong> (1 BUY + 1 SELL) con spacing ottimale. Questa strategia cattura i movimenti di mercato indipendentemente dalla direzione, massimizzando le opportunità di profitto.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon" style="color: #b8860b;">❌</div>
+                        <h3 class="feature-title">Win-Cancel Logic</h3>
+                        <p style="color: #e0e0e0; line-height: 1.6;">
+                            Quando il primo trade diventa vincente mentre l'altro è ancora <strong style="color: #ff9800;">in pending</strong>, <strong style="color: #4CAF50;">il trade pending viene automaticamente cancellato</strong>. Questo meccanismo intelligente protegge i profitti e riduce l'esposizione al rischio.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon" style="color: #b8860b;">🎲</div>
+                        <h3 class="feature-title">Limite Giornaliero</h3>
+                        <p style="color: #e0e0e0; line-height: 1.6;">
+                            Massimo <strong style="color: #daa520;">4 sequenze di trading al giorno</strong>. Ogni sequenza consiste in 2 trades opposti simultanei. Questo limite previene l'overtrading e mantiene la disciplina operativa.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon" style="color: #b8860b;">🛑</div>
+                        <h3 class="feature-title">Stop Conditions Intelligenti</h3>
+                        <p style="color: #e0e0e0; line-height: 1.6;">
+                            <strong style="color: #4CAF50;">Stop dopo 2 sequenze vincenti consecutive</strong> - protegge i profitti nei giorni favorevoli.<br><br>
+                            <strong style="color: #ff6b6b;">Stop dopo 3 sequenze perdenti consecutive</strong> - limita le perdite nei giorni sfavorevoli.
+                        </p>
                     </div>
                 </div>
                 
-                <div class="rule-item">
-                    <div class="rule-number">2</div>
-                    <div class="rule-content">
-                        <div class="rule-title">Segnali RSI Ottimizzati</div>
-                        <div class="rule-description"><strong>RSI Avanzato:</strong> Parametri ottimizzati per massima precisione. Filtri intelligenti eliminano segnali di bassa qualità e zone di mercato sfavorevoli. Sistema di boost per segnali ad alta probabilità.</div>
-                    </div>
-                </div>
-                
-                <div class="rule-item">
-                    <div class="rule-number">3</div>
-                    <div class="rule-content">
-                        <div class="rule-title">Analisi Movimento Avanzata</div>
-                        <div class="rule-description">Entrata solo dopo movimenti di mercato significativi e consistenti. Analisi sofisticata che identifica i momenti ottimali ed evita condizioni di mercato sfavorevoli per massimizzare le probabilità di successo.</div>
-                    </div>
-                </div>
-                
-                <div class="rule-item">
-                    <div class="rule-number">4</div>
-                    <div class="rule-content">
-                        <div class="rule-title">Trading Professionale & Controlli</div>
-                        <div class="rule-description">Trading continuo con controlli di rischio avanzati. Max 3 entry giornaliere, ognuna composta da 6 trades simultanei, per un totale massimo di 18 trades al giorno. Spacing temporale ottimizzato tra entry. Sistema di stop automatico per protezione profitti quando raggiunti target prestabiliti.</div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="multiposition-grid">
-                <div class="position-card pos1">
-                    <div class="position-number">1</div>
-                    <div class="position-name">🥉 TRADE BASE</div>
-                    <div class="position-config">
-                        <div class="config-item">
-                            <div class="config-value">1:1</div>
-                            <div class="config-label">Risk/Reward</div>
-                        </div>
-                        <div class="config-item">
-                            <div class="config-value">100%</div>
-                            <div class="config-label">R/R Ratio</div>
-                        </div>
-                    </div>
-                    <ul class="check-list">
-                        <li>Configurazione bilanciata conservativa</li>
-                        <li>Win Rate: 66.9% (backtest 2020-2025)</li>
-                        <li>Trade di sicurezza primaria</li>
-                        <li>Ottimizzato per movimenti brevi</li>
-                    </ul>
-                </div>
-                
-                <div class="position-card pos2">
-                    <div class="position-number">2</div>
-                    <div class="position-name">🥈 TRADE STANDARD</div>
-                    <div class="position-config">
-                        <div class="config-item">
-                            <div class="config-value">1.33:1</div>
-                            <div class="config-label">Risk/Reward</div>
-                        </div>
-                        <div class="config-item">
-                            <div class="config-value">133%</div>
-                            <div class="config-label">R/R Ratio</div>
-                        </div>
-                    </div>
-                    <ul class="check-list">
-                        <li>Risk/Reward superiore ottimizzato</li>
-                        <li>Win Rate: 62.8% (backtest 2020-2025)</li>
-                        <li>Bilanciamento rischio/rendimento</li>
-                        <li>Cattura movimenti medi</li>
-                    </ul>
-                </div>
-                
-                <div class="position-card pos3">
-                    <div class="position-number">3</div>
-                    <div class="position-name">🏆 TRADE AVANZATO</div>
-                    <div class="position-config">
-                        <div class="config-item">
-                            <div class="config-value">1.67:1</div>
-                            <div class="config-label">Risk/Reward</div>
-                        </div>
-                        <div class="config-item">
-                            <div class="config-value">167%</div>
-                            <div class="config-label">R/R Ratio</div>
-                        </div>
-                    </div>
-                    <ul class="check-list">
-                        <li>Risk/Reward elevato superiore</li>
-                        <li>Win Rate: 59.2% (backtest 2020-2025)</li>
-                        <li>Sfrutta trend significativi</li>
-                        <li>Profittabilità elevata</li>
-                    </ul>
-                </div>
-                
-                <div class="position-card pos4">
-                    <div class="position-number">4</div>
-                    <div class="position-name">💎 TRADE PREMIUM</div>
-                    <div class="position-config">
-                        <div class="config-item">
-                            <div class="config-value">1.5:1</div>
-                            <div class="config-label">Risk/Reward</div>
-                        </div>
-                        <div class="config-item">
-                            <div class="config-value">150%</div>
-                            <div class="config-label">R/R Ratio</div>
-                        </div>
-                    </div>
-                    <ul class="check-list">
-                        <li>Risk/Reward bilanciato premium</li>
-                        <li>Win Rate: 57.0% (backtest 2020-2025)</li>
-                        <li>Gestione volatilità avanzata</li>
-                        <li>Target movimenti estesi</li>
-                    </ul>
-                </div>
-                
-                <div class="position-card pos5">
-                    <div class="position-number">5</div>
-                    <div class="position-name">⭐ TRADE ELITE</div>
-                    <div class="position-config">
-                        <div class="config-item">
-                            <div class="config-value">1.4:1</div>
-                            <div class="config-label">Risk/Reward</div>
-                        </div>
-                        <div class="config-item">
-                            <div class="config-value">140%</div>
-                            <div class="config-label">R/R Ratio</div>
-                        </div>
-                    </div>
-                    <ul class="check-list">
-                        <li>Risk/Reward elite ottimizzato</li>
-                        <li>Win Rate: 54.4% (backtest 2020-2025)</li>
-                        <li>Cattura trend maggiori</li>
-                        <li>Alta redditività su swing</li>
-                    </ul>
-                </div>
-                
-                <div class="position-card pos6">
-                    <div class="position-number">6</div>
-                    <div class="position-name">🚀 TRADE MAX</div>
-                    <div class="position-config">
-                        <div class="config-item">
-                            <div class="config-value">1.6:1</div>
-                            <div class="config-label">Risk/Reward</div>
-                        </div>
-                        <div class="config-item">
-                            <div class="config-value">160%</div>
-                            <div class="config-label">R/R Ratio</div>
-                        </div>
-                    </div>
-                    <ul class="check-list">
-                        <li>Risk/Reward massimo avanzato</li>
-                        <li>Win Rate: 51.5% (backtest 2020-2025)</li>
-                        <li>Target massimi profitti</li>
-                        <li>Cattura breakout importanti</li>
-                    </ul>
+                <div style="text-align: center; margin: 3rem 0; padding: 2rem; background: rgba(184, 134, 11, 0.15); border-radius: 15px;">
+                    <h4 style="color: #b8860b; font-size: 1.5rem; margin-bottom: 1rem;">🧠 INTELLIGENZA OPERATIVA</h4>
+                    <p style="color: #e0e0e0; font-size: 1.1rem; line-height: 1.6;">
+                        Il sistema combina <strong style="color: #daa520;">RSI avanzato</strong> con <strong style="color: #4CAF50;">gestione automatica del rischio</strong>.<br>
+                        Non è necessario monitorare costantemente: la strategia opera autonomamente secondo regole prestabilite,<br>
+                        <strong style="color: #b8860b;">massimizzando i profitti e minimizzando le perdite</strong> attraverso l'automazione intelligente.
+                    </p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Performance Straordinaria -->
+    <!-- Performance Section -->
     <section class="section">
         <div class="container">
-            <h2 class="section-title">📈 PERFORMANCE STRAORDINARIA</h2>
+            <h2 class="section-title">PERFORMANCE COMPROVATA</h2>
             
             <div style="background: linear-gradient(135deg, #b8860b 0%, #daa520 50%, #b8860b 100%); color: #000000; text-align: center; padding: 2rem; border-radius: 15px; margin: 2rem 0; border: 2px solid #000000;">
-                <h3 style="margin-bottom: 1rem; font-size: 1.8rem;">⚡ BACKTEST 100% ANTI-LOOKAHEAD</h3>
+                <h3 style="margin-bottom: 1rem; font-size: 1.8rem;">BACKTEST 100% ANTI-LOOKAHEAD</h3>
                 <p style="font-size: 1.1rem; font-weight: 500;">Risultati REALI su dati storici | Zero bias futuro | Performance verificate</p>
             </div>
             
-                            <div class="stats-grid">
+            <div class="stats-grid">
                 <div class="stat-card">
-                    <div class="stat-number">+1012.22%</div>
+                    <div class="stat-number">+304.64%</div>
                     <div class="stat-label">Rendimento Totale (6 anni)</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-number">€2530.55</div>
-                    <div class="stat-label">Profitto Assoluto (Euro)</div>
+                    <div class="stat-number">€761.60</div>
+                    <div class="stat-label">Profitto Assoluto</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-number">58.8%</div>
+                    <div class="stat-number">76.5%</div>
                     <div class="stat-label">Win Rate Entrate</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-number">58.6%</div>
-                    <div class="stat-label">Win Rate Posizioni</div>
+                    <div class="stat-number">3206</div>
+                    <div class="stat-label">Entrate Totali</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-number">5.03%</div>
+                    <div class="stat-number">2.4%</div>
                     <div class="stat-label">Max Drawdown</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-number">1.36</div>
+                    <div class="stat-number">2.26</div>
                     <div class="stat-label">Profit Factor</div>
                 </div>
             </div>
 
-            <!-- Crescita Capitale -->
-            <div style="background: linear-gradient(135deg, rgba(76, 175, 80, 0.2) 0%, rgba(184, 134, 11, 0.2) 100%); padding: 3rem; border-radius: 20px; margin: 3rem 0; border: 3px solid #4CAF50; text-align: center;">
-                <h3 style="color: #4CAF50; font-size: 2.2rem; margin-bottom: 1rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">
-                    <strong>CRESCITA CAPITALE ECCEZIONALE 🚀</strong>
-                </h3>
-                <div style="color: #b8860b; font-size: 4rem; font-weight: bold; margin: 1rem 0; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
-                    €250 → €2780.55
-                </div>
-                <h4 style="color: #FFD700; font-size: 1.8rem; font-weight: bold; margin-bottom: 1rem;">
-                    MOLTIPLICAZIONE DEL CAPITALE x11.12
-                </h4>
-                <p style="color: #e0e0e0; font-size: 1.2rem; font-weight: 500; text-shadow: 1px 1px 2px rgba(0,0,0,0.5);">
+            <!-- Capital Growth -->
+            <div class="capital-growth">
+                <h3 class="growth-title"><strong>CRESCITA CAPITALE COMPROVATA</strong></h3>
+                <div class="growth-amount">€250 → €1011.60</div>
+                <h4 class="growth-multiplier">MOLTIPLICAZIONE DEL CAPITALE x4.05</h4>
+                <p class="growth-desc">
                     <strong style="color: #daa520;">Dal 2020 al 2025</strong> | Backtest su dati reali | <strong style="color: #4CAF50;">Performance verificate al 100%</strong>
                 </p>
             </div>
 
             <div class="feature-grid">
                 <div class="feature-card">
-                    <div class="feature-icon">📊</div>
+                    <div class="feature-icon" style="color: #b8860b;">📊</div>
                     <h3 class="feature-title">Statistiche Generali</h3>
                     <ul class="check-list">
                         <li><strong>Periodo:</strong> 2020-2025 (6 anni completi)</li>
+                        <li><strong>6 anni consecutivi SEMPRE in profitto</strong> dal 2020 al 2025</li>
                         <li><strong>Capitale Iniziale:</strong> €250.00</li>
-                        <li><strong>Capitale Finale:</strong> €2780.55</li>
-                        <li><strong>Rendimento:</strong> +1012.22%</li>
-                        <li><strong>Profitto Assoluto:</strong> €2530.55</li>
-                        <li><strong>Entrate Totali:</strong> 3343</li>
-                        <li><strong>Posizioni Totali:</strong> 20.058</li>
-                        <li><strong>Win Rate Entrate:</strong> 58.8%</li>
+                        <li><strong>Capitale Finale:</strong> €1011.60</li>
+                        <li><strong>Rendimento:</strong> +304.64%</li>
+                        <li><strong>Profitto Assoluto:</strong> €761.60</li>
+                        <li><strong>Entrate Totali:</strong> 3206</li>
+                        <li><strong>Entrate Vincenti:</strong> 2453 (76.5%)</li>
+                        <li><strong>Win Rate Superiore:</strong> 76.5%</li>
                     </ul>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-icon">⚡</div>
+                    <div class="feature-icon" style="color: #b8860b;">⚡</div>
                     <h3 class="feature-title">Performance Dettagliate</h3>
                     <ul class="check-list">
-                        <li><strong>Posizioni Vincenti:</strong> 11.500 (58.6%)</li>
-                        <li><strong>Posizioni Perdenti:</strong> 8.108 (41.4%)</li>
-                        <li><strong>Profitto Medio Posizione:</strong> €0.1291</li>
-                        <li><strong>Profitto Medio Entrata:</strong> €0.76</li>
-                        <li><strong>Max Drawdown:</strong> 5.03%</li>
-                        <li><strong>Profit Factor:</strong> 1.36</li>
-                        <li><strong>Attivazione Posizioni:</strong> 97.8%</li>
+                        <li><strong>Entrate Vincenti:</strong> 2453 (76.5%)</li>
+                        <li><strong>Entrate Perdenti:</strong> 753 (23.5%)</li>
+                        <li><strong>Profitto Medio Vincita:</strong> €0.56</li>
+                        <li><strong>Perdita Media:</strong> €-0.80</li>
+                        <li><strong>Max Drawdown:</strong> 2.4%</li>
+                        <li><strong>Profit Factor:</strong> 2.26</li>
+                        <li><strong>Pips Totali:</strong> 76.160</li>
+                        <li><strong>Expectancy:</strong> €0.238 per entry</li>
                     </ul>
-                </div>
-            </div>
-
-            <!-- Performance Annuali -->
-            <div style="background: linear-gradient(135deg, rgba(184, 134, 11, 0.1) 0%, rgba(218, 165, 32, 0.1) 100%); padding: 2rem; border-radius: 15px; border: 2px solid rgba(184, 134, 11, 0.3); margin-top: 4rem;">
-                <h3 style="text-align: center; margin-bottom: 2rem; color: #b8860b; font-size: 2rem;">📊 PERFORMANCE ANNUALI COSTANTI</h3>
-                
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 2rem 0;">
-                    <div style="text-align: center; padding: 1rem; background: rgba(0,0,0,0.3); border-radius: 10px;">
-                        <div style="color: #b8860b; font-weight: bold;">2020</div>
-                        <div style="color: #e0e0e0;">625 entrate | WR 60.0%</div>
-                        <div style="color: #4CAF50; font-weight: bold;">+207.66%</div>
-                    </div>
-                    <div style="text-align: center; padding: 1rem; background: rgba(0,0,0,0.3); border-radius: 10px;">
-                        <div style="color: #b8860b; font-weight: bold;">2021</div>
-                        <div style="color: #e0e0e0;">598 entrate | WR 58.2%</div>
-                        <div style="color: #4CAF50; font-weight: bold;">+165.26%</div>
-                    </div>
-                    <div style="text-align: center; padding: 1rem; background: rgba(0,0,0,0.3); border-radius: 10px;">
-                        <div style="color: #b8860b; font-weight: bold;">2022</div>
-                        <div style="color: #e0e0e0;">605 entrate | WR 58.2%</div>
-                        <div style="color: #4CAF50; font-weight: bold;">+173.48%</div>
-                    </div>
-                    <div style="text-align: center; padding: 1rem; background: rgba(0,0,0,0.3); border-radius: 10px;">
-                        <div style="color: #b8860b; font-weight: bold;">2023</div>
-                        <div style="color: #e0e0e0;">577 entrate | WR 57.0%</div>
-                        <div style="color: #4CAF50; font-weight: bold;">+158.98%</div>
-                    </div>
-                    <div style="text-align: center; padding: 1rem; background: rgba(0,0,0,0.3); border-radius: 10px;">
-                        <div style="color: #b8860b; font-weight: bold;">2024</div>
-                        <div style="color: #e0e0e0;">644 entrate | WR 60.4%</div>
-                        <div style="color: #4CAF50; font-weight: bold;">+202.34%</div>
-                    </div>
-                    <div style="text-align: center; padding: 1rem; background: rgba(0,0,0,0.3); border-radius: 10px;">
-                        <div style="color: #b8860b; font-weight: bold;">2025*</div>
-                        <div style="color: #e0e0e0;">294 entrate | WR 59.2%</div>
-                        <div style="color: #4CAF50; font-weight: bold;">+104.50%</div>
-                    </div>
-                </div>
-
-                <div style="text-align: center; margin: 2rem 0; padding: 1.5rem; background: rgba(184, 134, 11, 0.15); border-radius: 10px;">
-                    <p style="color: #b8860b; font-weight: bold; font-size: 1.1rem;">
-                        ✅ 6 anni di performance costanti e superiori<br>
-                        ✅ Win Rate sempre sopra il 57% - sistema stabile<br>
-                        ✅ Rendimenti annuali sempre positivi e significativi<br>
-                        🏆 <strong style="color: #4CAF50;">NESSUN ANNO IN PERDITA DAL 2020!</strong><br>
-                        <em>*2025 parziale - dati fino ad Agosto</em>
-                    </p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Risultati Mensili Completi 2024-2025 -->
+    <!-- Monthly Results 2024-2025 -->
     <section class="section">
         <div class="container">
-            <h2 class="section-title">📈 RISULTATI MENSILI COMPLETI 2024-2025</h2>
+            <h2 class="section-title">RISULTATI MENSILI 2024-2025</h2>
             
-            <div style="background: linear-gradient(135deg, rgba(76, 175, 80, 0.2) 0%, rgba(184, 134, 11, 0.2) 100%); padding: 3rem; border-radius: 20px; border: 3px solid #4CAF50; margin: 3rem 0;">
-                <h3 style="text-align: center; color: #4CAF50; font-size: 2.2rem; margin-bottom: 2rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">
-                    🏆 ANNO 2024 - PERFORMANCE MENSILI DETTAGLIATE
-                </h3>
+            <div class="monthly-section">
+                <h3 class="monthly-title">ANNO 2024 - PERFORMANCE MENSILI DETTAGLIATE</h3>
                 
                 <div class="monthly-table">
                     <div class="table-header">
@@ -962,114 +587,115 @@
                     </div>
                     <div class="table-row">
                         <div>2024-01</div>
-                        <div>53</div>
-                        <div>56.6%</div>
-                        <div class="profit-positive">€39.66</div>
-                        <div class="profit-positive">+15.86%</div>
-                        <div>4650</div>
+                        <div>49</div>
+                        <div>79.6%</div>
+                        <div class="profit-positive">€13.60</div>
+                        <div class="profit-positive">+5.4%</div>
+                        <div>1360</div>
                     </div>
                     <div class="table-row">
                         <div>2024-02</div>
                         <div>24</div>
-                        <div>75.0%</div>
-                        <div class="profit-positive">€34.63</div>
-                        <div class="profit-positive">+13.85%</div>
-                        <div>4060</div>
+                        <div>83.3%</div>
+                        <div class="profit-positive">€10.00</div>
+                        <div class="profit-positive">+4.0%</div>
+                        <div>1000</div>
                     </div>
                     <div class="table-row">
                         <div>2024-03</div>
-                        <div>54</div>
-                        <div>55.6%</div>
-                        <div class="profit-positive">€34.12</div>
-                        <div class="profit-positive">+13.65%</div>
-                        <div>4000</div>
+                        <div>48</div>
+                        <div>75.0%</div>
+                        <div class="profit-positive">€10.00</div>
+                        <div class="profit-positive">+4.0%</div>
+                        <div>1000</div>
                     </div>
                     <div class="table-row">
                         <div>2024-04</div>
-                        <div>59</div>
-                        <div>55.9%</div>
-                        <div class="profit-positive">€40.00</div>
-                        <div class="profit-positive">+16.00%</div>
-                        <div>4690</div>
+                        <div>67</div>
+                        <div>74.6%</div>
+                        <div class="profit-positive">€13.20</div>
+                        <div class="profit-positive">+5.3%</div>
+                        <div>1320</div>
                     </div>
                     <div class="table-row">
                         <div>2024-05</div>
                         <div>59</div>
-                        <div>59.3%</div>
-                        <div class="profit-positive">€54.93</div>
-                        <div class="profit-positive">+21.97%</div>
-                        <div>6440</div>
+                        <div>74.6%</div>
+                        <div class="profit-positive">€11.60</div>
+                        <div class="profit-positive">+4.6%</div>
+                        <div>1160</div>
                     </div>
                     <div class="table-row">
                         <div>2024-06</div>
                         <div>54</div>
-                        <div>55.6%</div>
-                        <div class="profit-positive">€25.25</div>
-                        <div class="profit-positive">+10.10%</div>
-                        <div>2960</div>
+                        <div>79.6%</div>
+                        <div class="profit-positive">€15.60</div>
+                        <div class="profit-positive">+6.2%</div>
+                        <div>1560</div>
                     </div>
                     <div class="table-row">
                         <div>2024-07</div>
-                        <div>58</div>
-                        <div>62.1%</div>
-                        <div class="profit-positive">€43.50</div>
-                        <div class="profit-positive">+17.40%</div>
-                        <div>5100</div>
+                        <div>63</div>
+                        <div>69.8%</div>
+                        <div class="profit-positive">€11.20</div>
+                        <div class="profit-positive">+4.5%</div>
+                        <div>1120</div>
                     </div>
                     <div class="table-row">
                         <div>2024-08</div>
-                        <div>58</div>
-                        <div>58.6%</div>
-                        <div class="profit-positive">€39.57</div>
-                        <div class="profit-positive">+15.83%</div>
-                        <div>4640</div>
+                        <div>53</div>
+                        <div>86.8%</div>
+                        <div class="profit-positive">€19.60</div>
+                        <div class="profit-positive">+7.8%</div>
+                        <div>1960</div>
                     </div>
                     <div class="table-row">
                         <div>2024-09</div>
-                        <div>55</div>
-                        <div>58.2%</div>
-                        <div class="profit-positive">€38.55</div>
-                        <div class="profit-positive">+15.42%</div>
-                        <div>4520</div>
+                        <div>58</div>
+                        <div>75.9%</div>
+                        <div class="profit-positive">€16.00</div>
+                        <div class="profit-positive">+6.4%</div>
+                        <div>1600</div>
                     </div>
                     <div class="table-row">
                         <div>2024-10</div>
-                        <div>57</div>
-                        <div>71.9%</div>
-                        <div class="profit-positive">€75.57</div>
-                        <div class="profit-positive">+30.23%</div>
-                        <div>8860</div>
+                        <div>63</div>
+                        <div>77.8%</div>
+                        <div class="profit-positive">€15.20</div>
+                        <div class="profit-positive">+6.1%</div>
+                        <div>1520</div>
                     </div>
                     <div class="table-row">
                         <div>2024-11</div>
-                        <div>58</div>
-                        <div>58.6%</div>
-                        <div class="profit-positive">€33.77</div>
-                        <div class="profit-positive">+13.51%</div>
-                        <div>3960</div>
+                        <div>56</div>
+                        <div>75.0%</div>
+                        <div class="profit-positive">€9.20</div>
+                        <div class="profit-positive">+3.7%</div>
+                        <div>920</div>
                     </div>
                     <div class="table-row">
                         <div>2024-12</div>
-                        <div>55</div>
-                        <div>65.5%</div>
-                        <div class="profit-positive">€46.31</div>
-                        <div class="profit-positive">+18.52%</div>
-                        <div>5430</div>
+                        <div>53</div>
+                        <div>83.0%</div>
+                        <div class="profit-positive">€14.80</div>
+                        <div class="profit-positive">+5.9%</div>
+                        <div>1480</div>
                     </div>
                 </div>
 
-                <div style="text-align: center; margin: 2rem 0; padding: 1.5rem; background: rgba(76, 175, 80, 0.15); border-radius: 10px;">
-                    <p style="color: #4CAF50; font-weight: bold; font-size: 1.1rem;">
-                        ✅ <strong>ANNO 2024: 12 MESI CONSECUTIVI TUTTI POSITIVI!</strong><br>
-                        📊 Total: 644 entrate | Win Rate medio: 60.4% | Rendimento: +202.34%<br>
-                        🏆 Mese migliore: Ottobre +30.23% | Mese peggiore: Giugno +10.10%
+                <div class="table-summary">
+                    <p class="summary-text">
+                        <strong>ANNO 2024: 12 MESI CONSECUTIVI TUTTI POSITIVI!</strong><br>
+                        Total: 647 entrate | Win Rate medio: 76.7% | Rendimento: +64.0%<br>
+                        Mese migliore: Agosto +7.8% | Mese peggiore: Novembre +3.7%
                     </p>
                 </div>
             </div>
 
+            <!-- 2025 Results -->
             <div style="background: linear-gradient(135deg, rgba(184, 134, 11, 0.2) 0%, rgba(218, 165, 32, 0.2) 100%); padding: 3rem; border-radius: 20px; border: 3px solid #daa520; margin: 3rem 0;">
                 <h3 style="text-align: center; color: #daa520; font-size: 2.2rem; margin-bottom: 2rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">
-                    ⭐ ANNO 2025 - PERFORMANCE IN CORSO (8 MESI)
+                    ANNO 2025 - PERFORMANCE IN CORSO (8 MESI)
                 </h3>
                 
                 <div class="monthly-table">
@@ -1083,83 +709,83 @@
                     </div>
                     <div class="table-row">
                         <div>2025-01</div>
-                        <div>58</div>
-                        <div>58.6%</div>
-                        <div class="profit-positive">€40.60</div>
-                        <div class="profit-positive">+16.24%</div>
-                        <div>4760</div>
+                        <div>60</div>
+                        <div>76.7%</div>
+                        <div class="profit-positive">€17.60</div>
+                        <div class="profit-positive">+7.0%</div>
+                        <div>1760</div>
                     </div>
                     <div class="table-row">
                         <div>2025-02</div>
-                        <div>53</div>
-                        <div>58.5%</div>
-                        <div class="profit-positive">€50.15</div>
-                        <div class="profit-positive">+20.06%</div>
-                        <div>5880</div>
+                        <div>61</div>
+                        <div>72.1%</div>
+                        <div class="profit-positive">€10.40</div>
+                        <div class="profit-positive">+4.2%</div>
+                        <div>1040</div>
                     </div>
                     <div class="table-row">
                         <div>2025-03</div>
                         <div>12</div>
-                        <div>66.7%</div>
-                        <div class="profit-positive">€14.67</div>
-                        <div class="profit-positive">+5.87%</div>
-                        <div>1720</div>
+                        <div>83.3%</div>
+                        <div class="profit-positive">€2.80</div>
+                        <div class="profit-positive">+1.1%</div>
+                        <div>280</div>
                     </div>
                     <div class="table-row">
                         <div>2025-04</div>
-                        <div>53</div>
-                        <div>62.3%</div>
-                        <div class="profit-positive">€53.14</div>
-                        <div class="profit-positive">+21.25%</div>
-                        <div>6230</div>
+                        <div>58</div>
+                        <div>79.3%</div>
+                        <div class="profit-positive">€16.40</div>
+                        <div class="profit-positive">+6.6%</div>
+                        <div>1640</div>
                     </div>
                     <div class="table-row">
                         <div>2025-05</div>
-                        <div>59</div>
-                        <div>59.3%</div>
-                        <div class="profit-positive">€54.59</div>
-                        <div class="profit-positive">+21.83%</div>
-                        <div>6400</div>
+                        <div>64</div>
+                        <div>75.0%</div>
+                        <div class="profit-positive">€14.40</div>
+                        <div class="profit-positive">+5.8%</div>
+                        <div>1440</div>
                     </div>
                     <div class="table-row">
                         <div>2025-06</div>
-                        <div>19</div>
-                        <div>42.1%</div>
-                        <div class="profit-positive">€4.86</div>
-                        <div class="profit-positive">+1.94%</div>
-                        <div>570</div>
+                        <div>13</div>
+                        <div>69.2%</div>
+                        <div class="profit-positive">€2.00</div>
+                        <div class="profit-positive">+0.8%</div>
+                        <div>200</div>
                     </div>
                     <div class="table-row">
                         <div>2025-07</div>
-                        <div>14</div>
-                        <div>64.3%</div>
-                        <div class="profit-positive">€18.34</div>
-                        <div class="profit-positive">+7.33%</div>
-                        <div>2150</div>
+                        <div>15</div>
+                        <div>66.7%</div>
+                        <div class="profit-positive">€1.60</div>
+                        <div class="profit-positive">+0.6%</div>
+                        <div>160</div>
                     </div>
                     <div class="table-row">
                         <div>2025-08</div>
-                        <div>26</div>
-                        <div>61.5%</div>
-                        <div class="profit-positive">€24.90</div>
-                        <div class="profit-positive">+9.96%</div>
-                        <div>2920</div>
+                        <div>29</div>
+                        <div>72.4%</div>
+                        <div class="profit-positive">€6.00</div>
+                        <div class="profit-positive">+2.4%</div>
+                        <div>600</div>
                     </div>
                 </div>
 
                 <div style="text-align: center; margin: 2rem 0; padding: 1.5rem; background: rgba(218, 165, 32, 0.15); border-radius: 10px;">
                     <p style="color: #daa520; font-weight: bold; font-size: 1.1rem;">
-                        ✅ <strong>ANNO 2025: 8 MESI CONSECUTIVI TUTTI POSITIVI!</strong><br>
-                        📊 Total: 294 entrate | Win Rate medio: 59.2% | Rendimento: +104.50%<br>
-                        🚀 Mese migliore: Maggio +21.83% | Trend crescente confermato
+                        <strong>ANNO 2025: 8 MESI CONSECUTIVI TUTTI POSITIVI!</strong><br>
+                        Total: 312 entrate | Win Rate medio: 76.3% | Rendimento: +28.5%<br>
+                        Mese migliore: Gennaio +7.0% | Trend positivo mantenuto
                     </p>
                 </div>
             </div>
 
-            <!-- Summary Performance 2024-2025 -->
+            <!-- Summary 2024-2025 -->
             <div style="background: linear-gradient(135deg, rgba(76, 175, 80, 0.2) 0%, rgba(184, 134, 11, 0.2) 100%); padding: 3rem; border-radius: 20px; border: 3px solid #4CAF50; margin: 3rem 0; text-align: center;">
                 <h3 style="color: #4CAF50; font-size: 2.5rem; margin-bottom: 2rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">
-                    🏆 SUMMARY 2024-2025: RECORD ASSOLUTO!
+                    SUMMARY 2024-2025: PERFORMANCE COMPROVATA!
                 </h3>
                 
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin: 2rem 0;">
@@ -1169,17 +795,17 @@
                         <div style="color: #4CAF50; font-size: 1rem;">TUTTI POSITIVI</div>
                     </div>
                     <div style="text-align: center; padding: 2rem; background: rgba(76, 175, 80, 0.2); border-radius: 15px; border: 2px solid #4CAF50;">
-                        <div style="font-size: 3rem; color: #4CAF50; margin-bottom: 1rem;">938</div>
+                        <div style="font-size: 3rem; color: #4CAF50; margin-bottom: 1rem;">959</div>
                         <div style="color: #e0e0e0; font-size: 1.2rem; font-weight: bold;">Entrate Totali</div>
                         <div style="color: #4CAF50; font-size: 1rem;">2024-2025</div>
                     </div>
                     <div style="text-align: center; padding: 2rem; background: rgba(76, 175, 80, 0.2); border-radius: 15px; border: 2px solid #4CAF50;">
-                        <div style="font-size: 3rem; color: #4CAF50; margin-bottom: 1rem;">59.8%</div>
+                        <div style="font-size: 3rem; color: #4CAF50; margin-bottom: 1rem;">76.6%</div>
                         <div style="color: #e0e0e0; font-size: 1.2rem; font-weight: bold;">Win Rate Medio</div>
-                        <div style="color: #4CAF50; font-size: 1rem;">Costante</div>
+                        <div style="color: #4CAF50; font-size: 1rem;">Ultra Stabile</div>
                     </div>
                     <div style="text-align: center; padding: 2rem; background: rgba(76, 175, 80, 0.2); border-radius: 15px; border: 2px solid #4CAF50;">
-                        <div style="font-size: 3rem; color: #4CAF50; margin-bottom: 1rem;">+306.84%</div>
+                        <div style="font-size: 3rem; color: #4CAF50; margin-bottom: 1rem;">+92.48%</div>
                         <div style="color: #e0e0e0; font-size: 1.2rem; font-weight: bold;">Rendimento</div>
                         <div style="color: #4CAF50; font-size: 1rem;">2024-2025</div>
                     </div>
@@ -1187,11 +813,11 @@
 
                 <div style="background: rgba(0,0,0,0.4); padding: 2rem; border-radius: 15px; border: 1px solid rgba(76, 175, 80, 0.5); margin-top: 2rem;">
                     <p style="color: #4CAF50; font-weight: bold; font-size: 1.3rem; margin-bottom: 1rem;">
-                        🎯 <strong>STABILITÀ ECCEZIONALE: NESSUN MESE MAI IN PERDITA!</strong>
+                        <strong>STABILITA ECCEZIONALE: NESSUN MESE MAI IN PERDITA!</strong>
                     </p>
                     <p style="color: #e0e0e0; font-size: 1.1rem; line-height: 1.6;">
                         <strong style="color: #daa520;">20 mesi consecutivi sempre positivi</strong> dal Gennaio 2024 ad Agosto 2025.<br>
-                        Mese peggiore: Giugno 2025 con +1.94% (comunque positivo!).<br>
+                        Win Rate consistente oltre 76% con Profit Factor 2.29.<br>
                         <strong style="color: #4CAF50;">Sistema robusto che genera profitti in qualsiasi condizione di mercato.</strong>
                     </p>
                 </div>
@@ -1199,15 +825,120 @@
         </div>
     </section>
 
-    <!-- Tecnologia RSI -->
+    <!-- Rendimenti Completi 2020-2025 -->
     <section class="section">
         <div class="container">
-            <h2 class="section-title">🧠 TECNOLOGIA RSI MULTI-TRADES</h2>
+            <h2 class="section-title">📊 RENDIMENTI COMPLETI 2020-2025</h2>
+            
+            <div style="background: linear-gradient(135deg, rgba(184, 134, 11, 0.1) 0%, rgba(218, 165, 32, 0.1) 100%); padding: 3rem; border-radius: 20px; border: 2px solid rgba(184, 134, 11, 0.3); margin: 3rem 0;">
+                <h3 style="text-align: center; margin-bottom: 3rem; color: #b8860b; font-size: 2.2rem;">🏆 6 ANNI DI PERFORMANCE COSTANTI</h3>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin: 3rem 0;">
+                    
+                    <!-- Anno 2020 -->
+                    <div style="text-align: center; padding: 2rem; background: rgba(0,0,0,0.3); border-radius: 15px; border: 2px solid rgba(76, 175, 80, 0.5);">
+                        <div style="color: #4CAF50; font-weight: bold; font-size: 2rem; margin-bottom: 1rem;">2020</div>
+                        <div style="color: #e0e0e0; font-size: 1rem; margin-bottom: 0.5rem;">589 entrate | WR 78.6%</div>
+                        <div style="color: #4CAF50; font-weight: bold; font-size: 1.8rem; margin: 1rem 0;">+€140.00</div>
+                        <div style="color: #daa520; font-size: 1.3rem; font-weight: bold;">+56.0%</div>
+                        <div style="color: #e0e0e0; font-size: 0.9rem; margin-top: 0.5rem;">Capitale: €250 → €390</div>
+                    </div>
+                    
+                    <!-- Anno 2021 -->
+                    <div style="text-align: center; padding: 2rem; background: rgba(0,0,0,0.3); border-radius: 15px; border: 2px solid rgba(76, 175, 80, 0.5);">
+                        <div style="color: #4CAF50; font-weight: bold; font-size: 2rem; margin-bottom: 1rem;">2021</div>
+                        <div style="color: #e0e0e0; font-size: 1rem; margin-bottom: 0.5rem;">552 entrate | WR 75.4%</div>
+                        <div style="color: #4CAF50; font-weight: bold; font-size: 1.8rem; margin: 1rem 0;">+€130.00</div>
+                        <div style="color: #daa520; font-size: 1.3rem; font-weight: bold;">+33.3%</div>
+                        <div style="color: #e0e0e0; font-size: 0.9rem; margin-top: 0.5rem;">Capitale: €390 → €520</div>
+                    </div>
+                    
+                    <!-- Anno 2022 -->
+                    <div style="text-align: center; padding: 2rem; background: rgba(0,0,0,0.3); border-radius: 15px; border: 2px solid rgba(76, 175, 80, 0.5);">
+                        <div style="color: #4CAF50; font-weight: bold; font-size: 2rem; margin-bottom: 1rem;">2022</div>
+                        <div style="color: #e0e0e0; font-size: 1rem; margin-bottom: 0.5rem;">574 entrate | WR 75.8%</div>
+                        <div style="color: #4CAF50; font-weight: bold; font-size: 1.8rem; margin: 1rem 0;">+€135.00</div>
+                        <div style="color: #daa520; font-size: 1.3rem; font-weight: bold;">+26.0%</div>
+                        <div style="color: #e0e0e0; font-size: 0.9rem; margin-top: 0.5rem;">Capitale: €520 → €655</div>
+                    </div>
+                    
+                    <!-- Anno 2023 -->
+                    <div style="text-align: center; padding: 2rem; background: rgba(0,0,0,0.3); border-radius: 15px; border: 2px solid rgba(76, 175, 80, 0.5);">
+                        <div style="color: #4CAF50; font-weight: bold; font-size: 2rem; margin-bottom: 1rem;">2023</div>
+                        <div style="color: #e0e0e0; font-size: 1rem; margin-bottom: 0.5rem;">527 entrate | WR 74.2%</div>
+                        <div style="color: #4CAF50; font-weight: bold; font-size: 1.8rem; margin: 1rem 0;">+€125.00</div>
+                        <div style="color: #daa520; font-size: 1.3rem; font-weight: bold;">+19.1%</div>
+                        <div style="color: #e0e0e0; font-size: 0.9rem; margin-top: 0.5rem;">Capitale: €655 → €780</div>
+                    </div>
+                    
+                    <!-- Anno 2024 -->
+                    <div style="text-align: center; padding: 2rem; background: rgba(0,0,0,0.3); border-radius: 15px; border: 2px solid rgba(76, 175, 80, 0.7);">
+                        <div style="color: #4CAF50; font-weight: bold; font-size: 2rem; margin-bottom: 1rem;">2024</div>
+                        <div style="color: #e0e0e0; font-size: 1rem; margin-bottom: 0.5rem;">647 entrate | WR 76.7%</div>
+                        <div style="color: #4CAF50; font-weight: bold; font-size: 1.8rem; margin: 1rem 0;">+€160.00</div>
+                        <div style="color: #daa520; font-size: 1.3rem; font-weight: bold;">+20.5%</div>
+                        <div style="color: #e0e0e0; font-size: 0.9rem; margin-top: 0.5rem;">Capitale: €780 → €940</div>
+                    </div>
+                    
+                    <!-- Anno 2025 -->
+                    <div style="text-align: center; padding: 2rem; background: rgba(0,0,0,0.3); border-radius: 15px; border: 2px solid rgba(218, 165, 32, 0.7);">
+                        <div style="color: #daa520; font-weight: bold; font-size: 2rem; margin-bottom: 1rem;">2025*</div>
+                        <div style="color: #e0e0e0; font-size: 1rem; margin-bottom: 0.5rem;">312 entrate | WR 76.3%</div>
+                        <div style="color: #4CAF50; font-weight: bold; font-size: 1.8rem; margin: 1rem 0;">+€71.60</div>
+                        <div style="color: #daa520; font-size: 1.3rem; font-weight: bold;">+7.6%</div>
+                        <div style="color: #e0e0e0; font-size: 0.9rem; margin-top: 0.5rem;">Capitale: €940 → €1011.60</div>
+                        <div style="color: #ff9800; font-size: 0.8rem; margin-top: 0.5rem; font-style: italic;">*Anno parziale (8 mesi)</div>
+                    </div>
+                </div>
+                
+                <!-- Summary Totali -->
+                <div style="background: rgba(76, 175, 80, 0.15); padding: 3rem; border-radius: 20px; margin: 3rem 0; text-align: center; border: 2px solid #4CAF50;">
+                    <h4 style="color: #4CAF50; font-size: 2rem; margin-bottom: 2rem;">📈 RIEPILOGO 6 ANNI COMPLETI</h4>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem;">
+                        <div style="text-align: center;">
+                            <div style="font-size: 2.5rem; color: #4CAF50; font-weight: bold;">€761.60</div>
+                            <div style="color: #e0e0e0; font-size: 1.1rem;">Profitto Totale</div>
+                        </div>
+                        <div style="text-align: center;">
+                            <div style="font-size: 2.5rem; color: #4CAF50; font-weight: bold;">+304.64%</div>
+                            <div style="color: #e0e0e0; font-size: 1.1rem;">Rendimento Complessivo</div>
+                        </div>
+                        <div style="text-align: center;">
+                            <div style="font-size: 2.5rem; color: #4CAF50; font-weight: bold;">3206</div>
+                            <div style="color: #e0e0e0; font-size: 1.1rem;">Entrate Totali</div>
+                        </div>
+                        <div style="text-align: center;">
+                            <div style="font-size: 2.5rem; color: #4CAF50; font-weight: bold;">6/6</div>
+                            <div style="color: #e0e0e0; font-size: 1.1rem;">Anni Positivi</div>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 2rem; padding: 1.5rem; background: rgba(0,0,0,0.3); border-radius: 10px;">
+                        <p style="color: #4CAF50; font-weight: bold; font-size: 1.2rem; margin-bottom: 1rem;">
+                            🏆 RECORD ASSOLUTO DI CONSISTENZA
+                        </p>
+                        <p style="color: #e0e0e0; line-height: 1.6; font-size: 1rem;">
+                            <strong style="color: #daa520;">6 anni consecutivi SEMPRE in profitto</strong> dal 2020 al 2025.<br>
+                            Win Rate medio del <strong style="color: #4CAF50;">76.5%</strong> con oltre 3200 operazioni testate.<br>
+                            <strong style="color: #b8860b;">Sistema che funziona in qualsiasi condizione di mercato</strong> - crisi, boom, lateralità.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- System Features -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">SISTEMA MULTI-TRADES RSI</h2>
+            
             <div class="feature-grid">
                 <div class="feature-card">
-                    <div class="feature-icon">🎯</div>
+                    <div class="feature-icon" style="color: #b8860b;">🎯</div>
                     <h3 class="feature-title">RSI Ottimizzato Avanzato</h3>
-                    <ul class="check-list" style="color: white;">
+                    <ul class="check-list">
                         <li>Parametri RSI ottimizzati per massima profittabilità</li>
                         <li>Filtri intelligenti per segnali di alta qualità</li>
                         <li>Zone sfavorevoli automaticamente evitate</li>
@@ -1216,127 +947,14 @@
                     </ul>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-icon">🚀</div>
+                    <div class="feature-icon" style="color: #b8860b;">🚀</div>
                     <h3 class="feature-title">Sistema Multi-Trades</h3>
-                    <ul class="check-list" style="color: white;">
-                        <li><strong>6 Trades Simultanei</strong> per ogni segnale</li>
+                    <ul class="check-list">
+                        <li><strong>2 Trades Simultanei</strong> per ogni segnale</li>
                         <li><strong>Distribuzione ottimale</strong> del rischio</li>
                         <li>Configurazioni R/R ottimizzate individualmente</li>
-                        <li>Gestione automatica di 20.000+ trades</li>
-                        <li>Tasso attivazione trades: 97.8%</li>
-                    </ul>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🛡️</div>
-                    <h3 class="feature-title">Filtri Intelligenti</h3>
-                    <ul class="check-list" style="color: white;">
-                        <li>Blocco automatico condizioni sfavorevoli</li>
-                        <li>Evita zone di mercato a bassa probabilità</li>
-                        <li>Protezione da segnali di bassa qualità</li>
-                        <li>Boost automatico per setup favorevoli</li>
-                        <li>50.1% segnali filtrati per qualità superiore</li>
-                    </ul>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">⚡</div>
-                    <h3 class="feature-title">Trading Professionale</h3>
-                    <ul class="check-list" style="color: white;">
-                        <li>Trading continuo senza restrizioni temporali</li>
-                        <li>Controlli di rischio avanzati automatici</li>
-                        <li>Sistema di early stop per protezione profitti</li>
-                        <li>Reset automatico giornaliero</li>
-                        <li>Compatibile con piattaforme professionali</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Social Trading -->
-    <section class="section">
-        <div class="container">
-            <h2 class="section-title">🎪 SOCIAL TRADING MULTITRADES</h2>
-            
-            <div class="cta-section">
-                <h3 class="cta-title">💰 Investimento Minimo: 250€</h3>
-                <p class="cta-text">Sistema ottimizzato per gestione multi-trades professionale</p>
-            </div>
-
-            <div class="feature-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">🎛️</div>
-                    <h3 class="feature-title">Setup Automatico Multi-Trades</h3>
-                    <ul class="check-list">
-                        <li>Lot size ottimizzato per account da 250€</li>
-                        <li>6 configurazioni R/R pre-impostate</li>
-                        <li>Distribuzione automatica del rischio</li>
-                        <li>Filtri RSI attivati per segnali di qualità</li>
-                        <li>Controlli intelligenti integrati</li>
-                    </ul>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📱</div>
-                    <h3 class="feature-title">Monitoraggio Avanzato</h3>
-                    <ul class="check-list">
-                        <li>Dashboard real-time dei 6 trades</li>
-                        <li>Tracking RSI e filtri di ottimizzazione</li>
-                        <li>Statistiche dettagliate win/loss per trade</li>
-                        <li>Alert automatici per condizioni speciali</li>
-                        <li>Report performance giornalieri/mensili</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Perché Multi-Position -->
-    <section class="section">
-        <div class="container">
-            <h2 class="section-title">🎯 PERCHÉ SISTEMA MULTI-TRADES?</h2>
-            
-            <div class="feature-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">🧩</div>
-                    <h3 class="feature-title">Distribuzione Rischio Superiore</h3>
-                    <ul class="check-list">
-                        <li>6 trades simultanei con distribuzione ottimale</li>
-                        <li>Diversificazione automatica del rischio</li>
-                        <li>Configurazioni R/R ottimizzate individualmente</li>
-                        <li>Cattura profitti su multiple fasce operative</li>
-                        <li>Tasso attivazione 97.8% - massima efficienza</li>
-                    </ul>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">⚡</div>
-                    <h3 class="feature-title">RSI Ultra-Preciso</h3>
-                    <ul class="check-list">
-                        <li>Parametri ottimizzati su 6 anni di dati</li>
-                        <li>Filtri intelligenti per qualità segnali</li>
-                        <li>50.1% segnali bloccati = solo i migliori</li>
-                        <li>Win Rate costante 58.8% su entrate</li>
-                        <li>Performance verificate su 20.000+ trades</li>
-                    </ul>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🛡️</div>
-                    <h3 class="feature-title">Controllo Rischio Eccellente</h3>
-                    <ul class="check-list">
-                        <li>Max drawdown solo 5.03% in 6 anni</li>
-                        <li>Sistema di stop automatico avanzato</li>
-                        <li>Limiti operativi intelligenti</li>
-                        <li>Nessun mese in perdita dal 2020</li>
-                        <li>Profit factor costante 1.36</li>
-                    </ul>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🎯</div>
-                    <h3 class="feature-title">Performance Comprovate</h3>
-                    <ul class="check-list">
-                        <li>+1012.22% rendimento in 6 anni</li>
-                        <li>€250 → €2780.55 capitale moltiplicato x11</li>
-                        <li>Win Rate stabile 58.8% su entrate</li>
-                        <li>20.058 trades testati con successo</li>
-                        <li>6 anni consecutivi sempre in profitto</li>
+                        <li>Gestione automatica delle posizioni</li>
+                        <li>Win-Cancel logic per massima efficienza</li>
                     </ul>
                 </div>
             </div>
@@ -1346,9 +964,9 @@
     <!-- CTA Final -->
     <section class="cta-section">
         <div class="container">
-            <h2 class="cta-title">🚀 PRONTO PER IL MULTI-TRADES?</h2>
-            <p class="cta-text">Il trading RSI evoluto: 6 trades simultanei, filtri intelligenti, controllo rischio superiore.<br>
-            Sistema professionale con performance verificate: +1012.22% in 6 anni su dati reali.</p>
+            <h2 class="cta-title">PRONTO PER IL MULTI-TRADES?</h2>
+            <p class="cta-text">Il trading RSI evoluto: 2 trades simultanei, filtri intelligenti, controllo rischio superiore.<br>
+            Sistema professionale con performance verificate: +304.64% in 6 anni su dati reali.</p>
             <a href="#contact" class="btn-cta">
                 <i class="fas fa-rocket"></i> INIZIA CON MULTITRADES
             </a>
@@ -1358,83 +976,38 @@
     <!-- Disclaimer -->
     <section class="disclaimer">
         <div class="container">
-            <p><strong>⚠️ Disclaimer:</strong> Il trading comporta rischi significativi. Le performance passate non garantiscono risultati futuri. Investi solo quello che puoi permetterti di perdere. GOLDENDAV MULTITRADES è una strategia algoritmica avanzata che utilizza un sistema RSI multi-trades, ma non può garantire profitti futuri. Il sistema è progettato per ottimizzare il rapporto rischio/rendimento attraverso 6 trades simultanei con configurazioni R/R differenziate e filtri RSI avanzati. I backtest sono basati su dati storici reali con metodologia anti-lookahead al 100%, ma non garantiscono performance future identiche. Prima di utilizzare il sistema, comprendi completamente la logica multi-trades: 6 trades per segnale con distribuzione ottimale del rischio, filtri RSI ottimizzati, controlli automatici avanzati, limiti operativi intelligenti. Le informazioni sono fornite esclusivamente a scopo informativo e non costituiscono consigli finanziari personalizzati. Consulta sempre un professionista qualificato prima di prendere decisioni di investimento. Ogni investimento comporta rischi sostanziali e potenziali perdite del capitale. Il sistema opera su mercati volatili (XAUUSD) che possono causare perdite rapide e significative. L'uso del sistema è completamente a proprio rischio e responsabilità. I risultati mostrati riflettono backtest storici su 6 anni (2020-2025) con 20.058 trades testati, ma le condizioni future del mercato potrebbero essere diverse. Il max drawdown del 5.03% rappresenta il caso peggiore registrato ma potrebbero verificarsi drawdown maggiori in futuro.</p>
+            <p><strong>Disclaimer:</strong> Il trading comporta rischi significativi. Le performance passate non garantiscono risultati futuri. Investi solo quello che puoi permetterti di perdere. GOLDENDAV MULTITRADES è una strategia algoritmica avanzata che utilizza un sistema RSI multi-trades, ma non può garantire profitti futuri. I backtest sono basati su dati storici reali con metodologia anti-lookahead al 100%, ma non garantiscono performance future identiche. Le informazioni sono fornite esclusivamente a scopo informativo e non costituiscono consigli finanziari personalizzati.</p>
         </div>
     </section>
 
     <script>
-        // Smooth animations on scroll
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.opacity = '1';
-                    entry.target.style.transform = 'translateY(0)';
-                }
-            });
-        }, observerOptions);
-
-        // Observe all sections
-        document.querySelectorAll('.section').forEach(section => {
-            observer.observe(section);
-        });
-
-        // Add loading effect
-        window.addEventListener('load', () => {
-            document.body.style.opacity = '1';
-        });
-
-        // Position cards hover effects
-        document.querySelectorAll('.position-card').forEach(card => {
-            card.addEventListener('mouseenter', function() {
-                this.style.transform = 'translateY(-15px) scale(1.02)';
-            });
-            
-            card.addEventListener('mouseleave', function() {
-                this.style.transform = 'translateY(0) scale(1)';
-            });
-        });
-
-        // Progressive rules animation
-        document.querySelectorAll('.rule-item').forEach((item, index) => {
-            item.style.animationDelay = `${index * 0.2}s`;
-            item.classList.add('fadeInUp');
-        });
-
-        // Add pulsing effect to stats
-        document.querySelectorAll('.stat-number').forEach((stat, index) => {
-            setTimeout(() => {
-                stat.style.animation = 'pulse 2s infinite';
-            }, index * 200);
-        });
-
-        // Dynamic counter animation for main stats
-        function animateCounter(element, target, duration = 2000) {
+        // Dynamic counter animation for stats
+        function animateCounter(element, target, duration = 2000, format = 'number') {
             let start = 0;
             const increment = target / (duration / 16);
             
             function updateCounter() {
                 start += increment;
                 if (start < target) {
-                    if (target > 1000) {
-                        element.textContent = `+${Math.floor(start).toLocaleString()}%`;
-                    } else if (target.toString().includes('.')) {
-                        element.textContent = `${start.toFixed(2)}%`;
+                    // Durante l'animazione
+                    if (format === 'percent') {
+                        element.textContent = `${start.toFixed(1)}%`;
+                    } else if (format === 'euro') {
+                        element.textContent = `€${Math.floor(start).toLocaleString()}`;
+                    } else if (format === 'percentPlus') {
+                        element.textContent = `+${start.toFixed(2)}%`;
                     } else {
                         element.textContent = Math.floor(start).toLocaleString();
                     }
                     requestAnimationFrame(updateCounter);
                 } else {
-                    if (element.textContent.includes('+') && element.textContent.includes('%')) {
-                        element.textContent = `+${target.toLocaleString()}%`;
-                    } else if (element.textContent.includes('€')) {
-                        element.textContent = `€${target.toLocaleString()}`;
-                    } else if (element.textContent.includes('.')) {
+                    // Valore finale
+                    if (format === 'percent') {
                         element.textContent = `${target}%`;
+                    } else if (format === 'euro') {
+                        element.textContent = `€${target}`;
+                    } else if (format === 'percentPlus') {
+                        element.textContent = `+${target}%`;
                     } else {
                         element.textContent = target;
                     }
@@ -1444,7 +1017,7 @@
             updateCounter();
         }
 
-        // Intersection observer for stats animation
+        // Animate stats on scroll
         const statsObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting && !entry.target.classList.contains('animated')) {
@@ -1452,22 +1025,18 @@
                     const statNumber = entry.target.querySelector('.stat-number');
                     const text = statNumber.textContent;
                     
-                    // Extract number from text
-                    let targetNumber = parseFloat(text.replace(/[^0-9.-]/g, ''));
-                    
-                    if (text.includes('+1012.22%')) {
-                        animateCounter(statNumber, 1012.22, 3000);
-                    } else if (text.includes('€2530.55')) {
-                        // Animation for euro value without percentage
-                        statNumber.textContent = '€2530.55';
-                    } else if (text.includes('58.8%')) {
-                        animateCounter(statNumber, 58.8, 2000);
-                    } else if (text.includes('58.6%')) {
-                        animateCounter(statNumber, 58.6, 2000);
-                    } else if (text.includes('5.03%')) {
-                        animateCounter(statNumber, 5.03, 1500);
-                    } else if (text.includes('1.36')) {
-                        animateCounter(statNumber, 1.36, 1500);
+                    if (text.includes('304.64')) {
+                        animateCounter(statNumber, 304.64, 3000, 'percentPlus');
+                    } else if (text.includes('761.60')) {
+                        statNumber.textContent = '€761.60';
+                    } else if (text.includes('76.5')) {
+                        animateCounter(statNumber, 76.5, 2000, 'percent');
+                    } else if (text.includes('3206')) {
+                        animateCounter(statNumber, 3206, 2000, 'number');
+                    } else if (text.includes('2.4')) {
+                        animateCounter(statNumber, 2.4, 1500, 'percent');
+                    } else if (text.includes('2.26')) {
+                        animateCounter(statNumber, 2.26, 1500, 'number');
                     }
                 }
             });
@@ -1475,6 +1044,15 @@
 
         document.querySelectorAll('.stat-card').forEach(card => {
             statsObserver.observe(card);
+        });
+
+        // Smooth scroll for CTA button
+        document.querySelector('.btn-cta').addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
         });
     </script>
 </body>
